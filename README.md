@@ -3,7 +3,7 @@
 Personal portfolio of **Salah Allam**, an AI-assisted web builder from Cairo, Egypt.
 I build e-commerce stores, sales pages and online platforms for teachers.
 
-**Live site:** https://salahallameg.netlify.app
+**Live site:** https://salahallam11.github.io
 
 ## Projects shown
 
@@ -18,7 +18,7 @@ I build e-commerce stores, sales pages and online platforms for teachers.
 - Plain HTML and CSS, no framework
 - Google Fonts: Bricolage Grotesque, Instrument Sans, JetBrains Mono
 - Built with the help of AI (Claude)
-- Hosted on Netlify
+- Hosted on GitHub Pages
 
 ## Structure
 
