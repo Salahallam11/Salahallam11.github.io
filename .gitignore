@@ -1,0 +1,8 @@
+# working copies, not part of the live site
+portfolio.html
+salah-portfolio/
+
+# system files
+.DS_Store
+Thumbs.db
+desktop.ini
