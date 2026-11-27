@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Salah Allam - AI-assisted web builder: e-commerce stores, sales pages and teacher platforms.">
+<meta name="description" content="Salah Allam - creative, AI-assisted builder: online stores, sales pages and teacher platforms, plus AI tips for any field.">
 <title>Salah Allam</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,6 +102,29 @@ a{color:inherit}
 .visit{font-weight:600;color:var(--accent);text-decoration:none;font-family:var(--mono);font-size:14px}
 .visit:hover{text-decoration:underline}
 
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:center}
+.story p{margin:0 0 16px;font-size:18px;color:var(--muted)}
+.story p:last-child{margin-bottom:0}
+.story strong{color:var(--fg)}
+.quote-card{margin:0;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--warm);border-radius:14px;padding:28px;position:relative}
+.quote-card .mark{font-family:var(--display);font-size:72px;line-height:.6;color:var(--warm);display:block;height:28px}
+.quote-card blockquote{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,28px);line-height:1.25}
+.quote-card figcaption{margin-top:16px;font-size:13px;color:var(--muted)}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.service{display:flex;flex-direction:column;gap:12px;transition:transform .15s,border-color .15s}
+.service:hover{transform:translateY(-3px);border-color:var(--accent)}
+.service .icon{font-size:28px;line-height:1}
+.card.service h3{font-family:var(--display);font-size:22px;font-weight:700;color:var(--fg);margin:0}
+.card.service p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.soon-banner{margin-top:28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:22px 26px;border:1px dashed var(--line);border-radius:14px;background:
+  linear-gradient(var(--line) 1px,transparent 1px) 0 0/28px 28px,
+  linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/28px 28px,var(--panel-2)}
+.soon-banner p{margin:0;flex:1;min-width:220px;color:var(--muted)}
+.soon-banner b{color:var(--fg)}
+
 /* skills */
 .skills-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;min-width:0}
@@ -149,7 +172,8 @@ a{color:inherit}
 footer{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px;margin-top:-40px}
 
 @media (max-width:860px){
-  .hero,.project,.skills-grid,.contact{grid-template-columns:1fr}
+  .hero,.project,.skills-grid,.contact,.about{grid-template-columns:1fr}
+  .services{grid-template-columns:repeat(2,minmax(0,1fr))}
   .project:nth-child(even) .browser{order:0}
   .portrait{justify-self:start;max-width:380px;margin-bottom:48px}
   .portrait .code{left:auto;right:-8px;bottom:-44px}
@@ -158,10 +182,11 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;ju
 @media (max-width:480px){
   .portrait .code{position:static;width:100%;margin-top:-28px}
   .portrait{margin-bottom:0}
+  .services{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}.cursor{animation:none}
-  .btn,.ig{transition:none}.btn:hover,.ig:hover{transform:none}
+  .btn,.ig,.service{transition:none}.btn:hover,.ig:hover,.service:hover{transform:none}
 }
 </style>
 
@@ -169,7 +194,8 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;ju
 
   <nav class="tabs" aria-label="Sections">
     <span class="brand">salah.allam</span>
-    <a href="#projects"><span>{}</span> projects.json</a>
+    <a href="#about"><span>¶</span> about.md</a>
+    <a href="#services"><span>{}</span> services.json</a>
     <a href="#skills"><span>#</span> skills.css</a>
     <a href="#experience"><span>⎇</span> experience.log</a>
     <a href="#contact"><span>@</span> contact.md</a>
@@ -178,10 +204,10 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;ju
   <header class="hero">
     <div>
       <p class="eyebrow">// Salah Allam · Cairo, Egypt · <b>open to projects</b></p>
-      <h1>I build <em>online stores</em> and sales pages that people <span class="cam">order from.</span></h1>
-      <p class="sub">AI-assisted web builder. I build e-commerce stores, sales pages and online platforms for teachers, from the first idea to the live link.</p>
+      <h1>Creative mind. <em>AI</em> in my hands. <span class="cam">Built to sell.</span></h1>
+      <p class="sub">I'm Salah. I build online stores, sales pages and teacher platforms with the help of AI, and I teach people how to use AI in their own field.</p>
       <div class="actions">
-        <a class="btn primary" href="#projects">See my work →</a>
+        <a class="btn primary" href="#services">What I do →</a>
         <a class="btn" href="https://www.instagram.com/3llam.11/" target="_blank" rel="noopener">Instagram ↗</a>
       </div>
     </div>
@@ -191,77 +217,72 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;ju
       <div class="code" aria-label="Profile summary written as code">
         <div class="head"><span class="dots"><i></i><i></i><i></i></span><span>salah.ts</span></div>
 <pre><span class="k">const</span> <span class="p">salah</span> = {
-  role: <span class="s">"web builder"</span>,
+  role: <span class="s">"creative builder"</span>,
   stack: [<span class="s">"AI"</span>, <span class="s">"Shopify"</span>],
-  english: <span class="s">"B2"</span>,
-  shipped: <span class="n">2</span>,
+  loves: [<span class="s">"games"</span>, <span class="s">"tech"</span>],
+  creative: <span class="n">true</span>,
 };<span class="cursor"></span></pre>
       </div>
     </div>
   </header>
 
-  <section id="projects">
+  <section id="about">
     <div class="sec-head">
-      <h2>Selected work</h2>
-      <span class="path">~/salah/<span>projects.json</span></span>
+      <h2>About me</h2>
+      <span class="path">~/salah/<span>about.md</span></span>
     </div>
 
-    <div class="projects">
-      <article class="project">
-        <div class="browser">
-          <div class="head"><span class="dots"><i></i><i></i><i></i></span><span class="url">atharcase.myeasyorders.com/funnels/smart-kids</span></div>
-          <img src="assets/smart-kids.webp" alt="Smart Kids landing page: book cover, 350 EGP price and an order button">
-        </div>
-        <div class="info">
-          <span class="kind">SALES FUNNEL · ATHAR CASE</span>
-          <h3>Smart Kids Book</h3>
-          <p>A one-product landing page for a children's book. It walks parents from the problem to the solution to the order form, in Egyptian Arabic.</p>
-          <ul class="feats">
-            <li>Countdown timer for the offer</li>
-            <li>Order form on the same page</li>
-            <li>Cash on delivery checkout</li>
-            <li>FAQ section to answer objections</li>
-          </ul>
-          <div class="tags"><span>EasyOrders</span><span>AI-assisted</span><span>RTL / Arabic</span></div>
-          <a class="visit" href="https://atharcase.myeasyorders.com/funnels/smart-kids" target="_blank" rel="noopener">Visit live page ↗</a>
-        </div>
-      </article>
+    <div class="about">
+      <div class="story">
+        <p>I'm Salah, a commerce student at Ain Shams University. But I always knew my place was somewhere else.</p>
+        <p>Since I was a kid I've loved games and technology. So I taught myself graphic design, video editing and building websites, and I worked on a lot of different things along the way.</p>
+        <p>The one thing I'm sure about: <strong>I'm creative.</strong> And when AI came out, I saw it as the best tool a creative person could get, not a threat.</p>
+      </div>
+      <figure class="quote-card">
+        <span class="mark" aria-hidden="true">“</span>
+        <blockquote>AI won't replace people. It will replace the people who don't know how to use it.</blockquote>
+        <figcaption class="mono">— so I'm here to help you use it</figcaption>
+      </figure>
+    </div>
+  </section>
 
-      <article class="project">
-        <div class="browser">
-          <div class="head"><span class="dots"><i></i><i></i><i></i></span><span class="url">7ettastore.myeasyorders.com</span></div>
-          <img src="assets/7etta.png" alt="7ETTA store home page with a free shipping banner and phone cases">
-        </div>
-        <div class="info">
-          <span class="kind">E-COMMERCE STORE · 7ETTA</span>
-          <h3>7ETTA Phone Cases</h3>
-          <p>A full online store for UV-printed phone cases, with a bold brand look. Customers can pick a design or upload their own photo or name.</p>
-          <ul class="feats">
-            <li>"Design your own case" option</li>
-            <li>Shipping prices by governorate</li>
-            <li>3-step ordering flow</li>
-            <li>WhatsApp support button</li>
-          </ul>
-          <div class="tags"><span>EasyOrders</span><span>Branding</span><span>Custom orders</span></div>
-          <a class="visit" href="https://7ettastore.myeasyorders.com/" target="_blank" rel="noopener">Visit live store ↗</a>
-        </div>
-      </article>
+  <section id="services">
+    <div class="sec-head">
+      <h2>What I do</h2>
+      <span class="path">~/salah/<span>services.json</span></span>
+    </div>
 
-      <article class="project">
-        <div class="browser">
-          <div class="head"><span class="dots"><i></i><i></i><i></i></span><span class="url">alaa-platform · launching soon</span></div>
-          <div class="soon-shot" role="img" aria-label="Alaa Platform, coming soon">
-            <div class="inner"><span class="badge">COMING SOON</span><b>Alaa Platform</b><span>npm run build<span class="cursor"></span></span></div>
-          </div>
-        </div>
-        <div class="info">
-          <span class="kind">TEACHER PLATFORM · IN PROGRESS</span>
-          <h3>Alaa Platform</h3>
-          <p>An online learning platform built for a teacher and their students. Launching soon.</p>
-          <div class="tags"><span>Education</span><span>AI-assisted</span><span>Web platform</span></div>
-          <span class="visit" style="color:var(--muted)">Live link coming soon</span>
-        </div>
+    <div class="services">
+      <article class="card service">
+        <span class="icon" aria-hidden="true">🛒</span>
+        <h3>Online stores</h3>
+        <p>Full e-commerce stores with a strong brand look, easy ordering and shipping set up for Egypt.</p>
+        <ul class="feats"><li>Shopify · EasyOrders</li><li>Cash on delivery</li><li>Mobile first</li></ul>
       </article>
+      <article class="card service">
+        <span class="icon" aria-hidden="true">📈</span>
+        <h3>Sales pages</h3>
+        <p>One-product pages that take the visitor from the problem to the order button, written in their language.</p>
+        <ul class="feats"><li>Copy that sells</li><li>Offers and countdowns</li><li>Order form on the page</li></ul>
+      </article>
+      <article class="card service">
+        <span class="icon" aria-hidden="true">🎓</span>
+        <h3>Teacher platforms</h3>
+        <p>Online platforms where teachers share lessons with their students and manage everything in one place.</p>
+        <ul class="feats"><li>Lessons and videos</li><li>Student access</li><li>Built for Arabic</li></ul>
+      </article>
+      <article class="card service">
+        <span class="icon" aria-hidden="true">🎨</span>
+        <h3>Design &amp; video</h3>
+        <p>Social media designs, product visuals and short videos, made faster and bolder with AI tools.</p>
+        <ul class="feats"><li>Photoshop</li><li>Video editing</li><li>AI visuals</li></ul>
+      </article>
+    </div>
+
+    <div class="soon-banner">
+      <span class="badge">COMING SOON</span>
+      <p><b>New work is on the way.</b> I'm picking my best projects to show here. Want to be one of them?</p>
+      <a class="btn primary" href="#contact">Start a project →</a>
     </div>
   </section>
 
@@ -316,7 +337,7 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;ju
       <div class="head">$ git log <b>--career</b></div>
       <div class="entry">
         <span class="branch b-build">build</span>
-        <div><h3>Web builder · Freelance</h3><p>Built the 7ETTA store and the Smart Kids sales funnel, and now building Alaa Platform for a teacher. I design the pages, write the copy and set up the ordering flow, using AI to move faster.</p></div>
+        <div><h3>Web builder · Freelance</h3><p>I build online stores, sales pages and teacher platforms for clients. I design the pages, write the copy and set up the ordering flow, using AI to move faster.</p></div>
       </div>
       <div class="entry">
         <span class="branch b-support">support</span>

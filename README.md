@@ -1,17 +1,17 @@
 # Salah Allam · Portfolio
 
-Personal portfolio of **Salah Allam**, an AI-assisted web builder from Cairo, Egypt.
-I build e-commerce stores, sales pages and online platforms for teachers.
+Personal site of **Salah Allam**, a creative, AI-assisted builder from Cairo, Egypt.
+I build online stores, sales pages and teacher platforms, and I teach people how to use AI in their own field.
 
 **Live site:** https://salahallam11.github.io
 
-## Projects shown
+## Sections
 
-| Project | Type | Link |
-|---|---|---|
-| Smart Kids Book | Sales funnel (Athar Case) | [Visit](https://atharcase.myeasyorders.com/funnels/smart-kids) |
-| 7ETTA Phone Cases | E-commerce store | [Visit](https://7ettastore.myeasyorders.com/) |
-| Alaa Platform | Teacher platform | Coming soon |
+- **About me**: my story and why I work with AI
+- **What I do**: online stores, sales pages, teacher platforms, design and video
+- **Skills**, **Experience** and **Contact**
+
+Selected work will be added later.
 
 ## Built with
 
