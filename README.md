@@ -9,9 +9,8 @@ I build online stores, sales pages and teacher platforms, and I teach people how
 
 - **About me**: my story and why I work with AI
 - **What I do**: online stores, sales pages, teacher platforms, design and video
+- **Selected work**: NOCAP, a Shopify store for an Egyptian streetwear brand
 - **Skills**, **Experience** and **Contact**
-
-Selected work will be added later.
 
 ## Built with
 
